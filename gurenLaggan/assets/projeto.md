@@ -1,0 +1,4 @@
+- Pelo menos um **texto** fixo.
+- **Um botão interativo.** O texto do botão deve ser criativo e **relacionado ao tema que você escolheu** (não precisa ser "Me clique!", use a criatividade!).
+- **Uma imagem** que represente o seu tema (pode ser da internet ou do seu computador).
+- **Ação do botão:** Quando o botão for clicado, um novo texto deve aparecer na tela. Esse texto também deve ser **relacionado ao seu tema e à ação do clique** (por exemplo, se o tema for "gatos" e o botão for "Miar", o texto poderia ser "Miau! Você fez o gatinho miar!").
